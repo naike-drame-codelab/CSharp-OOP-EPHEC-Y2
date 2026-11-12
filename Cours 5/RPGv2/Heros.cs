@@ -40,6 +40,7 @@ namespace RPGv2
         public virtual void Attaquer(Heros p2)
         {
             int degats;
+
             int bonus = 0;
             _deHeros.Lancer();
             degats = _deHeros.Lire();
@@ -57,6 +58,9 @@ namespace RPGv2
         }
         public void Duel(Heros p2)
         {
+            if (p2 is Mage) Console.WriteLine("Contre une mage?!" + _nom + " prend des risques !");
+          
+        
             while (IsVivant() && p2.IsVivant())
             {
                 Attaquer(p2);

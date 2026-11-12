@@ -4,7 +4,7 @@ using System.Text;
 
 namespace RPGv2
 {
-    class Mage : Heros
+    sealed class Mage : Heros
     {
         private int _puissance;
 

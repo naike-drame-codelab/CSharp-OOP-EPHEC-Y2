@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\naike\\repos\\CSharp-OOP-EPHEC-Y2\\Cours 5\\RPGv2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5330B25F-2C5E-53E9-BD37-AC85570CAE53}|RPGv2.csproj|c:\\users\\naike\\repos\\csharp-oop-ephec-y2\\cours 5\\rpgv2\\mage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5330B25F-2C5E-53E9-BD37-AC85570CAE53}|RPGv2.csproj|solutionrelative:mage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5330B25F-2C5E-53E9-BD37-AC85570CAE53}|RPGv2.csproj|c:\\users\\naike\\repos\\csharp-oop-ephec-y2\\cours 5\\rpgv2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5330B25F-2C5E-53E9-BD37-AC85570CAE53}|RPGv2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5330B25F-2C5E-53E9-BD37-AC85570CAE53}|RPGv2.csproj|c:\\users\\naike\\repos\\csharp-oop-ephec-y2\\cours 5\\rpgv2\\heros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5330B25F-2C5E-53E9-BD37-AC85570CAE53}|RPGv2.csproj|solutionrelative:heros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5330B25F-2C5E-53E9-BD37-AC85570CAE53}|RPGv2.csproj|c:\\users\\naike\\repos\\csharp-oop-ephec-y2\\cours 5\\rpgv2\\mage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5330B25F-2C5E-53E9-BD37-AC85570CAE53}|RPGv2.csproj|solutionrelative:mage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5330B25F-2C5E-53E9-BD37-AC85570CAE53}|RPGv2.csproj|c:\\users\\naike\\repos\\csharp-oop-ephec-y2\\cours 5\\rpgv2\\arme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -17,10 +21,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{5330B25F-2C5E-53E9-BD37-AC85570CAE53}|RPGv2.csproj|c:\\users\\naike\\repos\\csharp-oop-ephec-y2\\cours 5\\rpgv2\\de.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5330B25F-2C5E-53E9-BD37-AC85570CAE53}|RPGv2.csproj|solutionrelative:de.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5330B25F-2C5E-53E9-BD37-AC85570CAE53}|RPGv2.csproj|c:\\users\\naike\\repos\\csharp-oop-ephec-y2\\cours 5\\rpgv2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5330B25F-2C5E-53E9-BD37-AC85570CAE53}|RPGv2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,11 +30,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Mage.cs",
               "DocumentMoniker": "C:\\Users\\naike\\repos\\CSharp-OOP-EPHEC-Y2\\Cours 5\\RPGv2\\Mage.cs",
               "RelativeDocumentMoniker": "Mage.cs",
@@ -47,7 +47,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "De.cs",
               "DocumentMoniker": "C:\\Users\\naike\\repos\\CSharp-OOP-EPHEC-Y2\\Cours 5\\RPGv2\\De.cs",
               "RelativeDocumentMoniker": "De.cs",
@@ -55,8 +55,7 @@
               "RelativeToolTip": "De.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-18T14:42:56.133Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-18T14:42:56.133Z"
             },
             {
               "$type": "Document",
@@ -66,27 +65,27 @@
               "RelativeDocumentMoniker": "Heros.cs",
               "ToolTip": "C:\\Users\\naike\\repos\\CSharp-OOP-EPHEC-Y2\\Cours 5\\RPGv2\\Heros.cs",
               "RelativeToolTip": "Heros.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-18T14:53:04.003Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Arme.cs",
               "DocumentMoniker": "C:\\Users\\naike\\repos\\CSharp-OOP-EPHEC-Y2\\Cours 5\\RPGv2\\Arme.cs",
               "RelativeDocumentMoniker": "Arme.cs",
               "ToolTip": "C:\\Users\\naike\\repos\\CSharp-OOP-EPHEC-Y2\\Cours 5\\RPGv2\\Arme.cs",
               "RelativeToolTip": "Arme.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-18T14:52:02.166Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\naike\\repos\\CSharp-OOP-EPHEC-Y2\\Cours 5\\RPGv2\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",

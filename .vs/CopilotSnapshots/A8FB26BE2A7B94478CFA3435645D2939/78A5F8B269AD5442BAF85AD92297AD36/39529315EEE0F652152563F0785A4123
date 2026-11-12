@@ -1,0 +1,26 @@
+﻿Console.Write("Ecrire un mot d'au moins 10 lettres : ");
+string mot = Console.ReadLine();
+
+try
+{
+    if (MotValide(mot))
+    {
+        Console.WriteLine("Le mot est valide.");
+    }
+}
+catch (Exception e)
+{
+    Console.WriteLine("Le mot ne contient pas 10 lettres.");
+}
+
+static bool MotValide (string mot)
+{
+    if (mot != null)
+    {
+        if (mot.Length >= 10)
+        {
+            return true;
+        }
+    }
+    return false;
+}

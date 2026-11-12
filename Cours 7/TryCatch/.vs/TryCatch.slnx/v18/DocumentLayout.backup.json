@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\naike\\repos\\CSharp-OOP-EPHEC-Y2\\Cours 7\\TryCatch\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5633983F-BA94-4C06-B8B4-BE0DFFA93045}|TryCatch.csproj|c:\\users\\naike\\repos\\csharp-oop-ephec-y2\\cours 7\\trycatch\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5633983F-BA94-4C06-B8B4-BE0DFFA93045}|TryCatch.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\naike\\repos\\CSharp-OOP-EPHEC-Y2\\Cours 7\\TryCatch\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\naike\\repos\\CSharp-OOP-EPHEC-Y2\\Cours 7\\TryCatch\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T17:51:35.14Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
