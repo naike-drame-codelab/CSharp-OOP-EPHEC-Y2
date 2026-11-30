@@ -47,7 +47,7 @@ namespace FormDemo
         }
         private void l_controle_Click(object sender, EventArgs e)
         {
-            if(l_controle.ForeColor == Color.Black)
+            if (l_controle.ForeColor == Color.Black)
             {
                 l_controle.ForeColor = Color.Red;
             }
@@ -55,6 +55,30 @@ namespace FormDemo
             {
                 l_controle.ForeColor = Color.Black;
             }
+        }
+
+        private void b_ajouter_Click(object sender, EventArgs e)
+        {
+            if (t_saisie.Text != "")
+            {
+                textBox1.Text += t_saisie.Text + System.Environment.NewLine;
+                t_saisie.Text = "";
+            }
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+            MessageBox.Show("Load");
+        }
+
+        private void Form1_FormClosing(object sender, FormClosingEventArgs e)
+        {
+            MessageBox.Show("FormClosing");
+        }
+
+        private void Form1_FormClosed(object sender, FormClosedEventArgs e)
+        {
+            MessageBox.Show("FormClosed");
         }
     }
 }
