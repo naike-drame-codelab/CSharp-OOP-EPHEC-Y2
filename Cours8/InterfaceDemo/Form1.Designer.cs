@@ -39,7 +39,7 @@
             boutonSaisie.TabIndex = 0;
             boutonSaisie.Text = "Hello";
             boutonSaisie.UseVisualStyleBackColor = true;
-            boutonSaisie.Click += button1_Click;
+            boutonSaisie.Click += boutonSaisie_Click;
             // 
             // Form1
             // 
@@ -49,6 +49,7 @@
             Controls.Add(boutonSaisie);
             Name = "Form1";
             Text = "Form1";
+            Click += boutonSaisie_Click;
             ResumeLayout(false);
         }
 
